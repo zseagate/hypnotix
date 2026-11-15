@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-15T10:30:17Z",
+  "updated_at": "2026-11-15T18:36:49Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -8,7 +8,9 @@
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
       "live_id": "yL5sBnLL8PM",
-      "title": "【🔴LIVE直播中】#介文汲#黃介正#張延廷!蔣萬安震撼 ８萬人反攻沸騰!APEC中天前線 高市見習無望!黃仁勳遭設局 華為成大贏家?!｜鄭亦真辣晚報20261115完整版 @中天新聞CtiNews"
+      "stale": true,
+      "source": "last run",
+      "dead": true
     },
     {
       "name": "東森新聞 EBC News",
@@ -25,8 +27,8 @@
     {
       "name": "TVBS 新聞",
       "channel_id": "UC5nwNW4KdC0SzrhF9BXEYOQ",
-      "live_id": "FJxLSvIXoDY",
-      "title": "黃國昌偕館長陳之漢  陪蔣萬安臨江夜市拜票｜LIVE"
+      "live_id": "m_dhMSvUCIc",
+      "title": "🔴LIVE：TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台"
     },
     {
       "name": "華視新聞 CTS",
@@ -37,8 +39,8 @@
     {
       "name": "民視新聞 FTV",
       "channel_id": "UC2VmWn8dAqkzlQqvy02E1PA",
-      "live_id": "aHRH3mzdUgI",
-      "title": "⏰2026/11/15【#民視晚間新聞 LIVE】吳音寧座車遭槍擊？車燈破裂卡鋼珠　警方說話了／賴瑞隆掃街中過53歲生日　咖啡廳發送「限定飄帶」幫應援／劉建國造勢拚翻轉　喊「飄帶綁起來雲林動起來」"
+      "live_id": "ylYJSBUgaMA",
+      "title": "🟢LIVE 民視新聞24小時直播  FTV 新聞直播｜Taiwan News Live｜台湾ニュース Live｜대만 뉴스 방송 Live @FTV_News"
     },
     {
       "name": "公視新聞 PTS",
@@ -49,8 +51,8 @@
     {
       "name": "寰宇新聞 SET",
       "channel_id": "UCp2f7tGJGN6R9Muxipem8Nw",
-      "live_id": "G4WvN_kfCJo",
-      "title": "🔴Live／【倒數13天】搶攻夜市庶民票！蔣萬安臨江街夜市掃街拜票｜#寰宇新聞"
+      "live_id": "6IquAgfvYmc",
+      "title": "寰宇新聞24小時線上直播｜GlobalNewsTV 24h live news｜ 台湾のニュース24時間ライブ配信中 ｜대만 뉴스 생방송"
     },
     {
       "name": "寰宇財經",
