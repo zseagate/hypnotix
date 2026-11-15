@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-14T19:48:38Z",
+  "updated_at": "2026-11-15T00:50:56Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -7,10 +7,8 @@
     {
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
-      "live_id": "Ze2JoYip8Ls",
-      "stale": true,
-      "source": "last run",
-      "dead": true
+      "live_id": "wHLNIH_d-vo",
+      "title": "【🔴LIVE直播中】蔣萬安安心大遊行激出八萬人！大洋流今最終場！許淑華為東發號挨告！蘇巧慧神像斷牙專家示警！｜蘇貞蓉/黃韵筑報新聞20261115@中天新聞CtiNews"
     },
     {
       "name": "東森新聞 EBC News",
