@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-17T07:00:43Z",
+  "updated_at": "2026-11-17T18:17:07Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -8,13 +8,15 @@
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
       "live_id": "6IwIfZcZquY",
-      "title": "【中天直播 #LIVE】直搗蘇巧慧本命區 李四川樹林車掃最新 20261117 @中天新聞CtiNews"
+      "stale": true,
+      "source": "last run",
+      "dead": true
     },
     {
       "name": "東森新聞 EBC News",
       "channel_id": "UCR3asjvr_WAaxwJYEDV_Bfw",
       "live_id": "V1p33hqPrUk",
-      "title": "🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송"
+      "title": "【黃仁勳辭職後首發聲明願回歸輝達】🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송"
     },
     {
       "name": "東森財經新聞",
@@ -25,8 +27,8 @@
     {
       "name": "TVBS 新聞",
       "channel_id": "UC5nwNW4KdC0SzrhF9BXEYOQ",
-      "live_id": "VojaJDn-rXw",
-      "title": "海納百川車隊掃街 李四川今赴樹林板橋｜LIVE"
+      "live_id": "m_dhMSvUCIc",
+      "title": "🔴LIVE：TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台"
     },
     {
       "name": "華視新聞 CTS",
@@ -73,8 +75,8 @@
     {
       "name": "非凡財經 USTV",
       "channel_id": "UCYIVkruUoN04UjV9pkBTswg",
-      "live_id": "RRT3PoetBz0",
-      "title": "【完整公開】行政院長卓榮泰赴立院 施政報告備詢"
+      "live_id": "wAUx3pywTt8",
+      "title": "USTV非凡電視"
     },
     {
       "name": "CNN International",
