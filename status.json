@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-18T11:17:16Z",
+  "updated_at": "2026-11-18T20:08:33Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -8,7 +8,9 @@
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
       "live_id": "3Yy22dh0VG0",
-      "title": "【🔴LIVE直播中】#帥化民#謝寒冰#嚴震生!習高規格迎川普 心腹接機普丁!藍這4都可過關 高市硬碰中國!陳亭妃說過不認 竟要告中天! |張雅婷辣晚報20261118完整版@中天新聞CtiNews"
+      "stale": true,
+      "source": "last run",
+      "dead": true
     },
     {
       "name": "東森新聞 EBC News",
@@ -19,8 +21,8 @@
     {
       "name": "東森財經新聞",
       "channel_id": "UCuzqko_GKcj9922M1gUo__w",
-      "live_id": "uHsrjeBM87Y",
-      "title": "【財富達給厚LIVE】輝達砸銀彈固樁台廠！逆勢收紅股先突圍？ - 20261118 蔡侑達"
+      "live_id": "1I2iq41Akmo",
+      "title": "EBC 東森財經新聞24小時線上直播｜Taiwan EBC Financial News｜台湾 EBC 金融ニュース｜대만 뉴스 생방송"
     },
     {
       "name": "TVBS 新聞",
