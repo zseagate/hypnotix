@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-19T11:16:32Z",
+  "updated_at": "2026-11-19T20:08:32Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -8,19 +8,21 @@
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
       "live_id": "lKtyQ7Bu2H8",
-      "title": "【🔴LIVE直播中】#介文汲#栗正傑#謝寒冰!習拋大國和 中俄美峰會創歷史!高市握談驚魂10秒 習反應亮了!空軍一號轟鳴 解放軍不動如山!｜張雅婷辣晚報20261119完整版 @中天新聞CtiNews"
+      "stale": true,
+      "source": "last run",
+      "dead": true
     },
     {
       "name": "東森新聞 EBC News",
       "channel_id": "UCR3asjvr_WAaxwJYEDV_Bfw",
-      "live_id": "6OOOB3k4dpU",
-      "title": "🔴1119【Live】1740-2000東森晚安新聞／周五晚-周六晨 中北探13度！3千米高山有機會降雪／中美俄會晤登場！貿易戰俄烏局勢台灣成焦點／俄證實有帶「切格特」核彈箱 CNN：向川習展現實力"
+      "live_id": "V1p33hqPrUk",
+      "title": "🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송"
     },
     {
       "name": "東森財經新聞",
       "channel_id": "UCuzqko_GKcj9922M1gUo__w",
-      "live_id": "n70eE4Rbb_0",
-      "title": "【財富達給厚LIVE】Anthropic IPO點燃AI火種？ 熱門股爆雷 抱還是跑？ - 20261119 蔡侑達"
+      "live_id": "1I2iq41Akmo",
+      "title": "EBC 東森財經新聞24小時線上直播｜Taiwan EBC Financial News｜台湾 EBC 金融ニュース｜대만 뉴스 생방송"
     },
     {
       "name": "TVBS 新聞",
