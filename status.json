@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-19T20:08:32Z",
+  "updated_at": "2026-11-20T02:04:47Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -7,10 +7,8 @@
     {
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
-      "live_id": "lKtyQ7Bu2H8",
-      "stale": true,
-      "source": "last run",
-      "dead": true
+      "live_id": "HmP6vTd2QDc",
+      "title": "【🔴LIVE直播中】光電板偷塞高雄鳳山住宅區?經發局遭抓包黑箱居民怒槓!｜蔣柯接連出手洋流號恐擱淺?沈伯洋破圈座談同框黃珊珊?｜孫怡琳/劉又嘉 報新聞 20261120 @中天新聞CtiNews"
     },
     {
       "name": "東森新聞 EBC News",
