@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22T10:51:20Z",
+  "updated_at": "2026-11-22T19:12:16Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -8,7 +8,9 @@
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
       "live_id": "vbutrSa_96s",
-      "title": "【🔴LIVE直播中】#黃介正#嚴震生#李永萍!柯金口斷言「你會贏的」!蔣萬安車掃 韓國瑜來了!川普激辯 高市回日遭爆擊!｜鄭亦真辣晚報20261122完整版 @中天新聞CtiNews"
+      "stale": true,
+      "source": "last run",
+      "dead": true
     },
     {
       "name": "東森新聞 EBC News",
@@ -25,8 +27,8 @@
     {
       "name": "TVBS 新聞",
       "channel_id": "UC5nwNW4KdC0SzrhF9BXEYOQ",
-      "live_id": "fcP_rgPphoo",
-      "title": "韓國瑜.盧秀燕力挺蔣萬安 \"光榮台北團結向前\"大車掃｜LIVE"
+      "live_id": "m_dhMSvUCIc",
+      "title": "🔴LIVE：TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台"
     },
     {
       "name": "華視新聞 CTS",
@@ -61,8 +63,8 @@
     {
       "name": "台視新聞 TTV",
       "channel_id": "UC8ROUUjHzEQm-ndb69CX8Ww",
-      "live_id": "8_PczqyFces",
-      "title": "【完整公開】LIVE 第63屆金馬獎 得獎者後台感言區"
+      "live_id": "9iRAqBMakXY",
+      "title": "台視新聞台HD 24 小時線上直播｜TAIWAN TTV NEWS HD (Live)｜台湾のTTV ニュースHD (生放送)｜대만 뉴스 라이브"
     },
     {
       "name": "中視新聞 CTV",
