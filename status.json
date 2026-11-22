@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-21T18:50:13Z",
+  "updated_at": "2026-11-22T01:01:16Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -7,10 +7,8 @@
     {
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
-      "live_id": "eVwsXzugIck",
-      "stale": true,
-      "source": "last run",
-      "dead": true
+      "live_id": "GXAy-pyfDDU",
+      "title": "【🔴LIVE直播中】譙臭俗仔林淑芬大罷免大成功 告急?恐嚇? 賴再示警中國介選 酸洋流是幻象 蔣柯催關鍵票 蔣萬安拜會宋楚瑜搶這一票?｜黃韵筑.簡至豪報新聞 20261122@中天新聞CtiNews"
     },
     {
       "name": "東森新聞 EBC News",
