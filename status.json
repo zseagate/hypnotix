@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T08:55:05Z",
+  "updated_at": "2026-11-24T20:01:04Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -8,7 +8,9 @@
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
       "live_id": "xdiVQn3Ux3M",
-      "title": "【🔴LIVE直播中】蔣合體水庫阿姨!揭密紅色戰袍!沈伯洋MV侵權?盜知名學者肖像?救了台股?黃仁勳回鍋月老神助?藍綠車掃短兵相接是刻意安排?｜簡至豪報新聞20261124@中天新聞CtiNews"
+      "stale": true,
+      "source": "last run",
+      "dead": true
     },
     {
       "name": "東森新聞 EBC News",
@@ -26,7 +28,7 @@
       "name": "TVBS 新聞",
       "channel_id": "UC5nwNW4KdC0SzrhF9BXEYOQ",
       "live_id": "m_dhMSvUCIc",
-      "title": "🔴LIVE【黃仁勳重返輝達】：TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台"
+      "title": "🔴LIVE：TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台"
     },
     {
       "name": "華視新聞 CTS",
@@ -61,8 +63,8 @@
     {
       "name": "台視新聞 TTV",
       "channel_id": "UC8ROUUjHzEQm-ndb69CX8Ww",
-      "live_id": "-7KMvJskQPU",
-      "title": "【完整公開】LIVE 沈伯洋 大安文山車掃"
+      "live_id": "9iRAqBMakXY",
+      "title": "台視新聞台HD 24 小時線上直播｜TAIWAN TTV NEWS HD (Live)｜台湾のTTV ニュースHD (生放送)｜대만 뉴스 라이브"
     },
     {
       "name": "中視新聞 CTV",
