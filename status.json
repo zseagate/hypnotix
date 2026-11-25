@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-25T03:59:42Z",
+  "updated_at": "2026-11-25T16:56:15Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -8,7 +8,9 @@
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
       "live_id": "x3SMGddHfao",
-      "title": "【🔴LIVE直播中】沈伯洋\"索羅斯\"疑雲?側翼黑蔣攻勢再襲!川普新關稅衝擊台灣?川普特赦黃仁勳?黃樂定位曝光!光電推銷員是\"他\"?｜劉又嘉/洪淑芬報新聞20261125@中天新聞CtiNews"
+      "stale": true,
+      "source": "last run",
+      "dead": true
     },
     {
       "name": "東森新聞 EBC News",
@@ -19,14 +21,14 @@
     {
       "name": "東森財經新聞",
       "channel_id": "UCuzqko_GKcj9922M1gUo__w",
-      "live_id": "AEBeWMM1atA",
-      "title": "【看盤不中斷】EBC東森財經股市24小時直播｜Taiwan EBC Financial News 24hr Live｜台湾 EBC 金融ニュース24 時間オンライン放送｜대만 뉴스 생방송"
+      "live_id": "1I2iq41Akmo",
+      "title": "EBC 東森財經新聞24小時線上直播｜Taiwan EBC Financial News｜台湾 EBC 金融ニュース｜대만 뉴스 생방송"
     },
     {
       "name": "TVBS 新聞",
       "channel_id": "UC5nwNW4KdC0SzrhF9BXEYOQ",
-      "live_id": "WyNN0DBSjxg",
-      "title": "\"光榮台北團結向前\" 蔣萬安中正萬華大車掃｜LIVE"
+      "live_id": "2mCSYvcfhtc",
+      "title": "【ON AIR】TVBS新聞台 24 小時直播 |Taiwan News Live|台湾TVBS NEWS世界中のニュースを24時間配信中 | 대만 TVBS뉴스 24시간 생방송"
     },
     {
       "name": "華視新聞 CTS",
@@ -50,7 +52,7 @@
       "name": "寰宇新聞 SET",
       "channel_id": "UCp2f7tGJGN6R9Muxipem8Nw",
       "live_id": "6IquAgfvYmc",
-      "title": "【黃仁勳王者歸來】振奮!股市暴衝! 寰宇新聞24小時線上直播｜GlobalNewsTV 24h live news｜ 台湾のニュース24時間ライブ配信中 ｜대만 뉴스 생방송"
+      "title": "寰宇新聞24小時線上直播｜GlobalNewsTV 24h live news｜ 台湾のニュース24時間ライブ配信中 ｜대만 뉴스 생방송"
     },
     {
       "name": "寰宇財經",
