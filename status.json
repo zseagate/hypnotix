@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26T12:00:12Z",
+  "updated_at": "2026-11-26T21:24:48Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -8,7 +8,9 @@
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
       "live_id": "zAQiAz6NlzQ",
-      "title": "【🔴LIVE直播中】簡至豪播報最熱門新聞 30分鐘一次滿足｜今日最熱門 20261126 @中天新聞CtiNews"
+      "stale": true,
+      "source": "last run",
+      "dead": true
     },
     {
       "name": "東森新聞 EBC News",
@@ -25,8 +27,8 @@
     {
       "name": "TVBS 新聞",
       "channel_id": "UC5nwNW4KdC0SzrhF9BXEYOQ",
-      "live_id": "xgeXspVtrK0",
-      "title": "「光榮台北 團結向前」蔣萬安港湖車掃安可場｜LIVE"
+      "live_id": "m_dhMSvUCIc",
+      "title": "🔴LIVE：TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台"
     },
     {
       "name": "華視新聞 CTS",
@@ -49,8 +51,8 @@
     {
       "name": "寰宇新聞 SET",
       "channel_id": "UCp2f7tGJGN6R9Muxipem8Nw",
-      "live_id": "nY3-rqDZaXY",
-      "title": "🔴Live／【倒數02天】蔣萬安「光榮台北 團結向前」內湖南港大車掃－安可場｜#寰宇新聞"
+      "live_id": "6IquAgfvYmc",
+      "title": "寰宇新聞24小時線上直播｜GlobalNewsTV 24h live news｜ 台湾のニュース24時間ライブ配信中 ｜대만 뉴스 생방송"
     },
     {
       "name": "寰宇財經",
