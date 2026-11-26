@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-25T16:56:15Z",
+  "updated_at": "2026-11-26T01:40:58Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -7,28 +7,26 @@
     {
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
-      "live_id": "x3SMGddHfao",
-      "stale": true,
-      "source": "last run",
-      "dead": true
+      "live_id": "mqvPHM-ZLG4",
+      "title": "【中天直播 #LIVE】李四川\"百市萬攤達陣\" 侯友宜陪掃新莊宏泰市場 20261126@中天新聞"
     },
     {
       "name": "東森新聞 EBC News",
       "channel_id": "UCR3asjvr_WAaxwJYEDV_Bfw",
-      "live_id": "V1p33hqPrUk",
-      "title": "🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송"
+      "live_id": "9DD7riwvUwk",
+      "title": "🔴蔣萬安「願讓出市府路給沈伯洋」開票夜可改線上  今車掃最新回應"
     },
     {
       "name": "東森財經新聞",
       "channel_id": "UCuzqko_GKcj9922M1gUo__w",
-      "live_id": "1I2iq41Akmo",
-      "title": "EBC 東森財經新聞24小時線上直播｜Taiwan EBC Financial News｜台湾 EBC 金融ニュース｜대만 뉴스 생방송"
+      "live_id": "LufME3Kk9m8",
+      "title": "🔴蔣萬安「願讓出市府路給沈伯洋」開票夜可改線上 今車掃最新回應"
     },
     {
       "name": "TVBS 新聞",
       "channel_id": "UC5nwNW4KdC0SzrhF9BXEYOQ",
-      "live_id": "2mCSYvcfhtc",
-      "title": "【ON AIR】TVBS新聞台 24 小時直播 |Taiwan News Live|台湾TVBS NEWS世界中のニュースを24時間配信中 | 대만 TVBS뉴스 24시간 생방송"
+      "live_id": "j9-PH0NFaqg",
+      "title": "香港宏福苑大火一週年  大埔社區現場｜原音呈現LIVE"
     },
     {
       "name": "華視新聞 CTS",
@@ -39,8 +37,8 @@
     {
       "name": "民視新聞 FTV",
       "channel_id": "UC2VmWn8dAqkzlQqvy02E1PA",
-      "live_id": "ylYJSBUgaMA",
-      "title": "🟢LIVE 民視新聞24小時直播  FTV 新聞直播｜Taiwan News Live｜台湾ニュース Live｜대만 뉴스 방송 Live @FTV_News"
+      "live_id": "hWrSrbwMxc0",
+      "title": "【直播完整版】1126 延續高雄光榮！陳其邁合體賴瑞隆三民車掃｜民視快新聞｜"
     },
     {
       "name": "公視新聞 PTS",
@@ -75,8 +73,8 @@
     {
       "name": "非凡財經 USTV",
       "channel_id": "UCYIVkruUoN04UjV9pkBTswg",
-      "live_id": "wAUx3pywTt8",
-      "title": "USTV非凡電視"
+      "live_id": "rhvdz559QKQ",
+      "title": "【完整公開】美國宣布新一輪301關稅 行政院說明記者會"
     },
     {
       "name": "CNN International",
