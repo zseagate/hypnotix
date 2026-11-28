@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T03:09:12Z",
+  "updated_at": "2026-11-28T15:13:39Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -7,14 +7,14 @@
     {
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
-      "live_id": "4xrLbvS3Ex8",
-      "title": "【🔴LIVE直播中】九合一直擊全台投票特別報導 20261128 @中天新聞CtiNews"
+      "live_id": "6R-4pByMrKA",
+      "title": "【🔴LIVE直播中】決戰九合一最快開票特別報導 | 22:00選後新政局權威分析 20261128 @中天新聞CtiNews"
     },
     {
       "name": "東森新聞 EBC News",
       "channel_id": "UCR3asjvr_WAaxwJYEDV_Bfw",
-      "live_id": "dXgdX7jZytI",
-      "title": "🔴開票直播Live【2026九合一選舉聊天室】東森60小時不斷線！11/27-11/29 張炤和、陳瑩、黃慧婷、吳宇舒、房業涵、陳靜宜、李作珩 選戰即時分析"
+      "live_id": "V1p33hqPrUk",
+      "title": "🔴【2026選戰特別報導】東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송"
     },
     {
       "name": "東森財經新聞",
@@ -49,8 +49,8 @@
     {
       "name": "寰宇新聞 SET",
       "channel_id": "UCp2f7tGJGN6R9Muxipem8Nw",
-      "live_id": "6IquAgfvYmc",
-      "title": "寰宇新聞24小時線上直播｜GlobalNewsTV 24h live news｜ 台湾のニュース24時間ライブ配信中 ｜대만 뉴스 생방송"
+      "live_id": "w87VGpgd90U",
+      "title": "寰宇新聞台灣台 24小時直播｜TaiwanNewsTV 24h live news｜ 台湾のニュース24時間ライブ配信中  @globalnewstw"
     },
     {
       "name": "寰宇財經",
@@ -61,8 +61,8 @@
     {
       "name": "台視新聞 TTV",
       "channel_id": "UC8ROUUjHzEQm-ndb69CX8Ww",
-      "live_id": "HHNh7ZBrAgo",
-      "title": "【完整公開】LIVE 2026選舉特別報導 全台投票最新"
+      "live_id": "9iRAqBMakXY",
+      "title": "台視新聞台HD 24 小時線上直播｜TAIWAN TTV NEWS HD (Live)｜台湾のTTV ニュースHD (生放送)｜대만 뉴스 라이브"
     },
     {
       "name": "中視新聞 CTV",
