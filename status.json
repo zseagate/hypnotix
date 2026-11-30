@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T06:51:29Z",
+  "updated_at": "2026-11-30T22:05:55Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -8,13 +8,15 @@
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
       "live_id": "0kTL95RtiGI",
-      "title": "【中天直播#LIVE】蔣萬安黑髮回歸上班 主持北市道路交通安全會報 20261130  @中天新聞CtiNews"
+      "stale": true,
+      "source": "last run",
+      "dead": true
     },
     {
       "name": "東森新聞 EBC News",
       "channel_id": "UCR3asjvr_WAaxwJYEDV_Bfw",
       "live_id": "V1p33hqPrUk",
-      "title": "🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송"
+      "title": "【新莊工地牆倒3死】🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송"
     },
     {
       "name": "東森財經新聞",
