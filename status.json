@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T14:54:25Z",
+  "updated_at": "2026-12-02T12:58:08Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -8,25 +8,27 @@
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
       "live_id": "ea-XmRT-2xg",
-      "title": "【🔴LIVE直播中】金正恩訪陸獲高規接待 全球矚目習金會談登場｜黃仁勳赴國會作證拆彈 川普力挺挨轟賣股自肥｜中天SUPER夜線 20261201@中天新聞CtiNews"
+      "stale": true,
+      "source": "last run",
+      "dead": true
     },
     {
       "name": "東森新聞 EBC News",
       "channel_id": "UCR3asjvr_WAaxwJYEDV_Bfw",
       "live_id": "V1p33hqPrUk",
-      "title": "🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송"
+      "title": "【黃仁勳12小時聽證會】🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송"
     },
     {
       "name": "東森財經新聞",
       "channel_id": "UCuzqko_GKcj9922M1gUo__w",
-      "live_id": "VXHyaEuwkdo",
-      "title": "🔴世紀聽證會Live／黃仁勳神情輕鬆西裝赴國會聽證！與黃樂關係、輝達晶片流向...「如做偽證最重5年牢」"
+      "live_id": "AEBeWMM1atA",
+      "title": "【看盤不中斷】EBC東森財經股市24小時直播｜Taiwan EBC Financial News 24hr Live｜台湾 EBC 金融ニュース24 時間オンライン放送｜대만 뉴스 생방송"
     },
     {
       "name": "TVBS 新聞",
       "channel_id": "UC5nwNW4KdC0SzrhF9BXEYOQ",
       "live_id": "m_dhMSvUCIc",
-      "title": "🔴LIVE：TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台"
+      "title": "🔴LIVE：【股神巴菲特辭世】TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台"
     },
     {
       "name": "華視新聞 CTS",
@@ -73,8 +75,8 @@
     {
       "name": "非凡財經 USTV",
       "channel_id": "UCYIVkruUoN04UjV9pkBTswg",
-      "live_id": "wAUx3pywTt8",
-      "title": "USTV非凡電視"
+      "live_id": "eA6Aczd3FZM",
+      "title": "【@投資看非凡 】 非凡財經節目新聞24小時直播｜台股盤中即時分析｜股市現場｜全球財經世界報導 @ustvbiz"
     },
     {
       "name": "CNN International",
