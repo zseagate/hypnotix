@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T09:32:50Z",
+  "updated_at": "2026-12-04T20:28:31Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -8,13 +8,15 @@
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
       "live_id": "cNtsB1-jZms",
-      "title": "【🔴LIVE直播中】剛當選縣長!吳秀華遭檢傳喚跟民意作對?不副署普發2萬五虎將拚補選?盧秀燕發聲了縣長出征立委?黃敏惠反應曝｜譚若誼報新聞20261204@中天新聞CtiNews"
+      "stale": true,
+      "source": "last run",
+      "dead": true
     },
     {
       "name": "東森新聞 EBC News",
       "channel_id": "UCR3asjvr_WAaxwJYEDV_Bfw",
-      "live_id": "8nvRF7hpY8g",
-      "title": "🔴LIVE／白沙屯媽祖3天贊境首日！粉紅超跑到新北 穿越老街、跨三鶯大橋直奔三峽廣行宮"
+      "live_id": "V1p33hqPrUk",
+      "title": "🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송"
     },
     {
       "name": "東森財經新聞",
@@ -73,8 +75,8 @@
     {
       "name": "非凡財經 USTV",
       "channel_id": "UCYIVkruUoN04UjV9pkBTswg",
-      "live_id": "eA6Aczd3FZM",
-      "title": "【@投資看非凡 】 非凡財經節目新聞24小時直播｜台股盤中即時分析｜股市現場｜全球財經世界報導 @ustvbiz"
+      "live_id": "ymCIoa7nraI",
+      "title": "(AI即時翻譯)【完整公開】台積電美國新廠 擴建典禮川普現身"
     },
     {
       "name": "CNN International",
