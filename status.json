@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:37:32Z",
+  "updated_at": "2026-12-05T20:01:02Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -8,7 +8,9 @@
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
       "live_id": "T4hXaaKQ3VY",
-      "title": "【🔴LIVE直播中】#介文汲#栗正傑#謝寒冰!開火!伊朗官宣擊落美軍F16!黃仁勳2度走人?圍剿秀變笑柄!珠海航展震撼 殲20A塗裝變?|張雅婷辣晚報20261205完整版@中天新聞CtiNews"
+      "stale": true,
+      "source": "last run",
+      "dead": true
     },
     {
       "name": "東森新聞 EBC News",
@@ -25,8 +27,8 @@
     {
       "name": "TVBS 新聞",
       "channel_id": "UC5nwNW4KdC0SzrhF9BXEYOQ",
-      "live_id": "h3ZAS2uiOaM",
-      "title": "12/05晚間整點新聞"
+      "live_id": "m_dhMSvUCIc",
+      "title": "🔴LIVE：TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台"
     },
     {
       "name": "華視新聞 CTS",
