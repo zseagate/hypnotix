@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T20:28:31Z",
+  "updated_at": "2026-12-05T02:48:57Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -7,10 +7,8 @@
     {
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
-      "live_id": "cNtsB1-jZms",
-      "stale": true,
-      "source": "last run",
-      "dead": true
+      "live_id": "BAddosJKi7k",
+      "title": "【🔴LIVE直播中】封殺兩萬騙票五萬揭綠營奧步卓榮泰11度不副署還有下一步｜陳學聖爆盧秀燕設北中２競辦賴清德民調雙跌2028連任變數｜劉又嘉/黃韵筑 報新聞 20261205 @中天新聞CtiNews"
     },
     {
       "name": "東森新聞 EBC News",
@@ -75,8 +73,8 @@
     {
       "name": "非凡財經 USTV",
       "channel_id": "UCYIVkruUoN04UjV9pkBTswg",
-      "live_id": "ymCIoa7nraI",
-      "title": "(AI即時翻譯)【完整公開】台積電美國新廠 擴建典禮川普現身"
+      "live_id": "eA6Aczd3FZM",
+      "title": "【@投資看非凡 】 非凡財經節目新聞24小時直播｜台股盤中即時分析｜股市現場｜全球財經世界報導 @ustvbiz"
     },
     {
       "name": "CNN International",
