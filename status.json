@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:31:01Z",
+  "updated_at": "2026-12-06T20:00:31Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -8,7 +8,9 @@
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
       "live_id": "U7t1N60gNfk",
-      "title": "【🔴LIVE直播中】#黃介正#張延廷#孫大千!何欣純.江啟臣13開票所同票!黃仁勳恐2度離職!何橞瑢珠海第一線 G20普丁不去! | 張雅婷辣晚報20261206完整版@中天新聞CtiNews"
+      "stale": true,
+      "source": "last run",
+      "dead": true
     },
     {
       "name": "東森新聞 EBC News",
@@ -25,8 +27,8 @@
     {
       "name": "TVBS 新聞",
       "channel_id": "UC5nwNW4KdC0SzrhF9BXEYOQ",
-      "live_id": "vAN5zIkc5z0",
-      "title": "黃仁勳王者歸來 川普強勢背書！11天復職大逆轉 揭白宮助攻、AI霸業與台灣情誼｜LIVE｜TVBS NEWS"
+      "live_id": "m_dhMSvUCIc",
+      "title": "🔴LIVE：TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台"
     },
     {
       "name": "華視新聞 CTS",
@@ -37,8 +39,8 @@
     {
       "name": "民視新聞 FTV",
       "channel_id": "UC2VmWn8dAqkzlQqvy02E1PA",
-      "live_id": "YjUhPKvhVxI",
-      "title": "⏰2026/12/06【#民視晚間新聞 LIVE】林廷翰拒接兒少處長！謝國樑拿「李洋」辯護／伯洋競總今熄燈！小水滴不捨落淚　周末人潮估破1萬人／普發現金延燒！何欣純親上火線：上任盤點有盈餘就分紅"
+      "live_id": "ylYJSBUgaMA",
+      "title": "🟢LIVE 民視新聞24小時直播  FTV 新聞直播｜Taiwan News Live｜台湾ニュース Live｜대만 뉴스 방송 Live @FTV_News"
     },
     {
       "name": "公視新聞 PTS",
