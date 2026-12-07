@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:00:31Z",
+  "updated_at": "2026-12-07T02:19:56Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -7,10 +7,8 @@
     {
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
-      "live_id": "U7t1N60gNfk",
-      "stale": true,
-      "source": "last run",
-      "dead": true
+      "live_id": "WTXrUB1x0Qc",
+      "title": "【🔴LIVE直播中】\"13投票所同票\"不尋常?解密!江啟臣、何欣純「隔空叫戰!」｜藍軍大舉殺進\"沈伯洋巢穴?!\"前藍委曝2028翻身｜賴麗櫻/洪淑芬 報新聞 20261207 @中天新聞CtiNews"
     },
     {
       "name": "東森新聞 EBC News",
@@ -21,14 +19,14 @@
     {
       "name": "東森財經新聞",
       "channel_id": "UCuzqko_GKcj9922M1gUo__w",
-      "live_id": "1I2iq41Akmo",
-      "title": "EBC 東森財經新聞24小時線上直播｜Taiwan EBC Financial News｜台湾 EBC 金融ニュース｜대만 뉴스 생방송"
+      "live_id": "AEBeWMM1atA",
+      "title": "【看盤不中斷】EBC東森財經股市24小時直播｜Taiwan EBC Financial News 24hr Live｜台湾 EBC 金融ニュース24 時間オンライン放送｜대만 뉴스 생방송"
     },
     {
       "name": "TVBS 新聞",
       "channel_id": "UC5nwNW4KdC0SzrhF9BXEYOQ",
-      "live_id": "m_dhMSvUCIc",
-      "title": "🔴LIVE：TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台"
+      "live_id": "ptjjBCOdIQw",
+      "title": "蔣萬安出席表揚  115年度臺北市傑出市民｜LIVE"
     },
     {
       "name": "華視新聞 CTS",
@@ -75,8 +73,8 @@
     {
       "name": "非凡財經 USTV",
       "channel_id": "UCYIVkruUoN04UjV9pkBTswg",
-      "live_id": "eA6Aczd3FZM",
-      "title": "【@投資看非凡 】 非凡財經節目新聞24小時直播｜台股盤中即時分析｜股市現場｜全球財經世界報導 @ustvbiz"
+      "live_id": "WADkjtlfmvk",
+      "title": "【完整公開】國安基金規模擬擴大 立院財委會審查"
     },
     {
       "name": "CNN International",
