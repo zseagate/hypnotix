@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T03:24:17Z",
+  "updated_at": "2026-12-09T20:10:41Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -8,7 +8,9 @@
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
       "live_id": "JrfeDP45mvk",
-      "title": "【中天直播#LIVE】新北市小內閣下週公布?!李四川出席五股感恩茶會 20261209 @中天新聞CtiNews"
+      "stale": true,
+      "source": "last run",
+      "dead": true
     },
     {
       "name": "東森新聞 EBC News",
