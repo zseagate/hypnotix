@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T20:10:41Z",
+  "updated_at": "2026-12-10T09:15:42Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -7,10 +7,8 @@
     {
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
-      "live_id": "JrfeDP45mvk",
-      "stale": true,
-      "source": "last run",
-      "dead": true
+      "live_id": "z8Hubn6hQMI",
+      "title": "【🔴LIVE直播中】張忠謀缺電說台電:從未聽聞教召1年1次徐巧芯狠提解方2026代表字出爐\"推薦人是他 5億詐團首腦落網潛逃奢華曝｜簡至豪/何織羽報新聞20261210@中天新聞CtiNews"
     },
     {
       "name": "東森新聞 EBC News",
