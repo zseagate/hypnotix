@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T23:00:15Z",
+  "updated_at": "2026-12-12T14:00:30Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -8,13 +8,15 @@
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
       "live_id": "LOof1MAEM8k",
-      "title": "【🔴LIVE直播中】核能爭議中央又不同調！台南補選賴清德出招卡妃？花蓮驗票沒翻盤 張峻喊提選舉無效之訴！PUNCH死因曝光！｜孫怡琳.林佩潔報新聞 20261212 @中天新聞CtiNews"
+      "stale": true,
+      "source": "last run",
+      "dead": true
     },
     {
       "name": "東森新聞 EBC News",
       "channel_id": "UCR3asjvr_WAaxwJYEDV_Bfw",
-      "live_id": "V1p33hqPrUk",
-      "title": "🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송"
+      "live_id": "E0zhe2gkXBs",
+      "title": "EBC 東森新聞 51 頻道 24小時線上直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송"
     },
     {
       "name": "東森財經新聞",
@@ -25,8 +27,8 @@
     {
       "name": "TVBS 新聞",
       "channel_id": "UC5nwNW4KdC0SzrhF9BXEYOQ",
-      "live_id": "2mCSYvcfhtc",
-      "title": "【ON AIR】TVBS新聞台 24 小時直播 |Taiwan News Live|台湾TVBS NEWS世界中のニュースを24時間配信中 | 대만 TVBS뉴스 24시간 생방송"
+      "live_id": "UaW9b4JayNM",
+      "title": "【LIVE】2026新北歡樂耶誕城 萌幻巨星耶誕演唱會｜Day 1"
     },
     {
       "name": "華視新聞 CTS",
