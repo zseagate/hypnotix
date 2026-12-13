@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T05:52:28Z",
+  "updated_at": "2026-12-13T21:02:50Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -8,7 +8,9 @@
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
       "live_id": "MzZxv12s06c",
-      "title": "【🔴LIVE直播中】盧秀燕表態3時間點?雲花驗票爆大瑕疵?普發現金造謠戰?三班護病比跳票?梁傑財案新畫面!塞爾維亞大爆炸!｜畢倩涵/劉又嘉 報新聞 20261213 @中天新聞CtiNews"
+      "stale": true,
+      "source": "last run",
+      "dead": true
     },
     {
       "name": "東森新聞 EBC News",
