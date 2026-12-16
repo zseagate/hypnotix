@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:41:17Z",
+  "updated_at": "2026-12-16T16:49:57Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -8,7 +8,9 @@
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
       "live_id": "uqVa_aajYj8",
-      "title": "【🔴LIVE直播中】鄭麗文盧秀燕將會面！汪志冰聲押被政治操作？習近平、川普密會三小時！雙城論壇登場！｜譚若誼/洪淑芬報新聞20261216@中天新聞CtiNews"
+      "stale": true,
+      "source": "last run",
+      "dead": true
     },
     {
       "name": "東森新聞 EBC News",
@@ -25,8 +27,8 @@
     {
       "name": "TVBS 新聞",
       "channel_id": "UC5nwNW4KdC0SzrhF9BXEYOQ",
-      "live_id": "PWCp7y76cxI",
-      "title": "G20落幕換川習四會 密談近三小時聚集AI台灣川普稱美已拿到格陵蘭 普丁擺脫外交孤立"
+      "live_id": "m_dhMSvUCIc",
+      "title": "🔴LIVE： TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台"
     },
     {
       "name": "華視新聞 CTS",
