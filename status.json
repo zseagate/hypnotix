@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:49:57Z",
+  "updated_at": "2026-12-16T23:50:48Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -7,10 +7,8 @@
     {
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
-      "live_id": "uqVa_aajYj8",
-      "stale": true,
-      "source": "last run",
-      "dead": true
+      "live_id": "kUJNpTBmm1c",
+      "title": "【🔴LIVE直播中】川普:不支持台灣領導人想法舉動 鄭盧會定調\"立委補選後再談總統選舉\"｜黃仁勳再爆婚外情\"傳涉台女\"\"｜孫怡琳/林佩潔 報新聞 20261217 @中天新聞CtiNews"
     },
     {
       "name": "東森新聞 EBC News",
@@ -28,7 +26,7 @@
       "name": "TVBS 新聞",
       "channel_id": "UC5nwNW4KdC0SzrhF9BXEYOQ",
       "live_id": "m_dhMSvUCIc",
-      "title": "🔴LIVE： TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台"
+      "title": "🔴LIVE： TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台 2026-12-16 23:50"
     },
     {
       "name": "華視新聞 CTS",
