@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:34:37Z",
+  "updated_at": "2026-12-18T00:17:05Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -7,10 +7,8 @@
     {
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
-      "live_id": "KWBgyop6aS4",
-      "stale": true,
-      "source": "last run",
-      "dead": true
+      "live_id": "WeEzx5zeGYQ",
+      "title": "【🔴LIVE直播中】賴軍校演說\"訓斥\"訕笑學官司院秘書長\"嗆法務部長說謊\"｜\"央行升息半碼\"放寬房市信用管制 23年首國內\"第一例本土茲卡｜孫怡琳/林佩潔報新聞20261218@中天新聞CtiNews"
     },
     {
       "name": "東森新聞 EBC News",
@@ -51,8 +49,8 @@
     {
       "name": "寰宇新聞 SET",
       "channel_id": "UCp2f7tGJGN6R9Muxipem8Nw",
-      "live_id": "6IquAgfvYmc",
-      "title": "寰宇新聞24小時線上直播｜GlobalNewsTV 24h live news｜ 台湾のニュース24時間ライブ配信中 ｜대만 뉴스 생방송"
+      "live_id": "RDt7Y8PZPBs",
+      "title": "🔴Live／【輝達國安風暴】換盧特尼克被圍剿！美兩黨議員輪番砲轟 晶片走私責任互踢皮球！黃仁勳案燒向川普政府｜#寰宇新聞"
     },
     {
       "name": "寰宇財經",
