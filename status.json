@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:42:09Z",
+  "updated_at": "2026-12-19T04:19:46Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -7,10 +7,8 @@
     {
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
-      "live_id": "WeEzx5zeGYQ",
-      "stale": true,
-      "source": "last run",
-      "dead": true
+      "live_id": "pQVfXaHY0J8",
+      "title": "【🔴LIVE直播中】2028國民黨誰出戰?民調曝!院檢互槓官說謊?雙警命案林信吾\"靠酒逃死\"?8席立委綠拚7守5?梁傑財今告別式!｜賴麗櫻/蘇貞蓉報新聞20261219@中天新聞CtiNews"
     },
     {
       "name": "東森新聞 EBC News",
