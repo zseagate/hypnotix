@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:58:57Z",
+  "updated_at": "2026-12-19T23:49:38Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -7,10 +7,8 @@
     {
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
-      "live_id": "KXcrc4h8s6U",
-      "stale": true,
-      "source": "last run",
-      "dead": true
+      "live_id": "Tn7KAv0kZXw",
+      "title": "【🔴LIVE直播中】雙北小內閣\"2028關鍵?\"立委補選\"藍搶四席!\"綠曝破口?｜看護移工\"雇主今上街\"\"外包商遭疑國安!\"台電回應了!｜蘇貞蓉/林佩潔報新聞20261220 @中天新聞CtiNews"
     },
     {
       "name": "東森新聞 EBC News",
