@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:46:51Z",
+  "updated_at": "2026-12-20T16:59:33Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -8,7 +8,9 @@
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
       "live_id": "dbtOM5Xz3q4",
-      "title": "【🔴LIVE直播中】#介文汲#張延廷#黃敬平! 川普中台混談 恐靠攏北京! 鄭盧密會 16:0選後清算? 范斯被噓爆 黃仁勳火了! | 張雅婷辣晚報20261220完整版@中天新聞CtiNews"
+      "stale": true,
+      "source": "last run",
+      "dead": true
     },
     {
       "name": "東森新聞 EBC News",
@@ -25,8 +27,8 @@
     {
       "name": "TVBS 新聞",
       "channel_id": "UC5nwNW4KdC0SzrhF9BXEYOQ",
-      "live_id": "arsugW4DEBw",
-      "title": "🔴12/20【LIVE】TVBS NEWS晚間整點新聞 重點直播 Taiwan News 20261220"
+      "live_id": "m_dhMSvUCIc",
+      "title": "🔴LIVE： TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台"
     },
     {
       "name": "華視新聞 CTS",
@@ -37,8 +39,8 @@
     {
       "name": "民視新聞 FTV",
       "channel_id": "UC2VmWn8dAqkzlQqvy02E1PA",
-      "live_id": "5VG0ixTK8Xc",
-      "title": "⏰2026/12/20【#民視晚間新聞 LIVE】退休女師「2個月被騙1800萬」女車手遭愛情詐騙淪幫凶／卸任前砲火全開！秦慧珠批傅崐萁：不需要反省嗎／台南殺警案！林信吾二審逃死　徐國勇籲檢察官提上訴"
+      "live_id": "ylYJSBUgaMA",
+      "title": "🟢LIVE 民視新聞24小時直播  FTV 新聞直播｜Taiwan News Live｜台湾ニュース Live｜대만 뉴스 방송 Live @FTV_News"
     },
     {
       "name": "公視新聞 PTS",
