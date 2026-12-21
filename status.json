@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T14:31:35Z",
+  "updated_at": "2026-12-21T22:25:52Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -8,7 +8,9 @@
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
       "live_id": "tGB56PBKWdw",
-      "title": "【🔴LIVE直播中】依大法官釋憲已判無期 二警殉職嫌犯確定逃死 把台電測量員當匪諜公審 廣告公司遭起底幫英助選｜中天SUPER夜線 20261221@中天新聞CtiNews"
+      "stale": true,
+      "source": "last run",
+      "dead": true
     },
     {
       "name": "東森新聞 EBC News",
@@ -20,7 +22,7 @@
       "name": "東森財經新聞",
       "channel_id": "UCuzqko_GKcj9922M1gUo__w",
       "live_id": "1I2iq41Akmo",
-      "title": "EBC 東森財經新聞24小時線上直播｜Taiwan EBC Financial News｜台湾 EBC 金融ニュース｜대만 뉴스 생방송"
+      "title": "EBC 東森財經新聞24小時線上直播｜Taiwan EBC Financial News｜台湾 EBC 金融ニュース｜대만 뉴스 생방송 2026-12-21 22:25"
     },
     {
       "name": "TVBS 新聞",
@@ -56,19 +58,19 @@
       "name": "寰宇財經",
       "channel_id": "UCSZwcE1d1SAGyc1yvQGSOjQ",
       "live_id": "yAUQQ0DhPxI",
-      "title": "寰宇新聞財經台 24小時線上直播｜GlobalNewsTV 24h live news｜ 台湾のニュース24時間ライブ配信中 ｜대만 뉴스 생방송"
+      "title": "寰宇新聞財經台 24小時線上直播｜GlobalNewsTV 24h live news｜ 台湾のニュース24時間ライブ配信中 ｜대만 뉴스 생방송 2026-12-21 22:25"
     },
     {
       "name": "台視新聞 TTV",
       "channel_id": "UC8ROUUjHzEQm-ndb69CX8Ww",
       "live_id": "9iRAqBMakXY",
-      "title": "台視新聞台HD 24 小時線上直播｜TAIWAN TTV NEWS HD (Live)｜台湾のTTV ニュースHD (生放送)｜대만 뉴스 라이브"
+      "title": "台視新聞台HD 24 小時線上直播｜TAIWAN TTV NEWS HD (Live)｜台湾のTTV ニュースHD (生放送)｜대만 뉴스 라이브 2026-12-21 22:25"
     },
     {
       "name": "中視新聞 CTV",
       "channel_id": "UCmH4q-YjeazayYCVHHkGAMA",
       "live_id": "TCnaIE_SAtM",
-      "title": "中視新聞LIVE直播頻道24小時線上直播｜Taiwan CTV news HD 24h live news |台湾のCTV ニュースHD 대만 24시간 뉴스채널  | (生放送)"
+      "title": "中視新聞LIVE直播頻道24小時線上直播｜Taiwan CTV news HD 24h live news |台湾のCTV ニュースHD 대만 24시간 뉴스채널  | (生放送) 2026-12-21 22:25"
     },
     {
       "name": "非凡財經 USTV",
