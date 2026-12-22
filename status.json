@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T05:53:54Z",
+  "updated_at": "2026-12-22T13:39:58Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -8,13 +8,15 @@
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
       "live_id": "CJUb__Os818",
-      "title": "【🔴LIVE直播中】潘孟安曝執行死刑大實話？恐有死囚上刑場解民怨？奧美道歉被掀網軍洗讚！盧秀燕、陳其邁下一步曝光！｜譚若誼 劉又嘉報新聞 20261222 @中天新聞CtiNews"
+      "stale": true,
+      "source": "last run",
+      "dead": true
     },
     {
       "name": "東森新聞 EBC News",
       "channel_id": "UCR3asjvr_WAaxwJYEDV_Bfw",
-      "live_id": "V1p33hqPrUk",
-      "title": "🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송"
+      "live_id": "rfCl557Yd0U",
+      "title": "🔴1222【Live】1955-2155東森世界日報／日跨年恐遇10年一遇大雪！北海道等7區留意／大雪封路！日本滑雪勝地淪陸上孤島困百客／金價跌出甜甜價 買氣升 專家看好2027年漲"
     },
     {
       "name": "東森財經新聞",
