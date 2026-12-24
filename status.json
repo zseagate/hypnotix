@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T09:56:35Z",
+  "updated_at": "2026-12-24T18:26:19Z",
   "total": 14,
   "resolved": 14,
   "failed": 0,
@@ -8,7 +8,9 @@
       "name": "中天新聞 CTI News",
       "channel_id": "UCpu3bemTQwAU8PqM4kJdoEQ",
       "live_id": "4qCmspNTQV0",
-      "title": "【🔴LIVE直播中】殉職警化療嬤悼孫惹哭旁人 莊瑞雄稱藍白委陪獻花秀味足｜藍營民調近8成促速執行死刑 軍公教\"明年加薪4%\"受惠人數曝｜洪淑芬 簡至豪報新聞 20261224 @中天電視CtiTv"
+      "stale": true,
+      "source": "last run",
+      "dead": true
     },
     {
       "name": "東森新聞 EBC News",
@@ -37,8 +39,8 @@
     {
       "name": "民視新聞 FTV",
       "channel_id": "UC2VmWn8dAqkzlQqvy02E1PA",
-      "live_id": "Y6RNDUox4MI",
-      "title": "⏰2026/12/24【#民視晚間新聞 LIVE】後龍工地尋仇!嫌開三槍　無辜工人肩膀中彈送醫／南韓首爾一日兩場抗議！學生遊行反彈劾　央行員工剃頭反搬家／桃園老公寓外牆磁磚掉落　耶老爬外牆修補原因曝"
+      "live_id": "ylYJSBUgaMA",
+      "title": "🟢LIVE 民視新聞24小時直播  FTV 新聞直播｜Taiwan News Live｜台湾ニュース Live｜대만 뉴스 방송 Live @FTV_News"
     },
     {
       "name": "公視新聞 PTS",
